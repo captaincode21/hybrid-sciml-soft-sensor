@@ -1,0 +1,16 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Large generated time-series CSVs (regenerated via python -m src.plant.simulator)
+data/raw/*.csv
+data/processed/*.csv
+
+# Jupyter & OS artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
