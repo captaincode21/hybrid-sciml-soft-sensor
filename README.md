@@ -1,6 +1,6 @@
 # Hybrid Physics-Informed Soft Sensor & Fault Detector for Continuous MMA Polymerization
 
-A fault-tolerant **Scientific Machine Learning (SciML)** soft sensor that estimates unmeasured polymer quality attributes—**monomer conversion (\(X_m\))** and **number-average molecular weight (\(M_n\))**—every **1 second** across **20-minute offline QC lab blind gaps**, while detecting and isolating thermocouple faults in real time.
+A fault-tolerant **Scientific Machine Learning (SciML)** soft sensor that estimates unmeasured polymer quality attributes, **monomer conversion (\(X_m\))** and **number-average molecular weight (\(M_n\))**, every **1 second** across **20-minute offline QC lab blind gaps**, while detecting and isolating thermocouple faults in real time.
 
 ---
 
